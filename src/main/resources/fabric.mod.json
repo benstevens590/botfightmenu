@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "botfightmenu",
+  "version": "${version}",
+  "name": "Bot Fight Menu",
+  "description": "A menu (/botfight) for picking which VexBot to fight. Addon for VexBot.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.botfight.BotFightMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vexbot": "*"
+  }
+}
